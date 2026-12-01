@@ -1,0 +1,59 @@
+# ===============================
+# Power BI
+# ===============================
+# Power BI Project (.pbip) local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+
+# Lock / backup / temp files
+*.pbix.bak
+~$*.pbix
+~$*.pbit
+*.tmp
+
+# Uncomment if you don't want to commit large .pbix binaries
+# (prefer saving as .pbip for version control)
+# *.pbix
+
+# ===============================
+# Data files
+# ===============================
+# Raw / sensitive / large exports (keep sample data committed)
+data/raw/
+data/private/
+*.xlsx~
+~$*.xlsx
+~$*.xls
+~$*.csv
+
+# ===============================
+# Python (data prep scripts)
+# ===============================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===============================
+# Secrets / config
+# ===============================
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
